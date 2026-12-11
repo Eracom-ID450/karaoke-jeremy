@@ -6,6 +6,19 @@
     <title>jeremy</title>
   </head>
   <body>
-    <h1>yo</h1>
+    <main id="stage"></main>
+    <script src="karaoke.js"></script>
+    <script>
+      const k = new Karaoke("#stage");
+      k.loop = true;
+      k.load("QuePaseElMundo.lrc");
+      k.play();
+      k.pauseOnClick();
+    </script>
+    <style>
+      .karaoke-current {
+        color: red;
+      }
+    </style>
   </body>
 </html>
