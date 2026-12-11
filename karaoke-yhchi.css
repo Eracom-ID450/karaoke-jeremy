@@ -1,48 +1,50 @@
 /* karaoke-yhchi — see karaoke-yhchi.js */
 
+@import url("https://fonts.googleapis.com/css2?family=Luxurious+Script&display=swap");
+
 .karaoke-yhchi {
-	background: #fff;
-	color: #000;
+  background: #c6c6c6;
+  color: #ffffff;
 }
 
 .karaoke-yhchi .karaoke-lines {
-	position: absolute;
-	inset: 0;
-	display: flex;
-	align-items: center;
-	justify-content: center;
-	padding: 0 4vw;
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 4vw;
 }
 
 .karaoke-yhchi .karaoke-line {
-	display: none;
-	margin: 0;
-	font-family: Monaco, Menlo, "Courier New", monospace;
-	font-size: 10vh;
-	line-height: 1.1;
-	text-align: center;
-	overflow-wrap: anywhere;
+  display: none;
+  margin: 0;
+  font-family: "Luxurious Script", cursive;
+  font-size: 10vh;
+  line-height: 1.1;
+  text-align: center;
+  overflow-wrap: anywhere;
 }
 
 .karaoke-yhchi .karaoke-line.karaoke-current {
-	display: block;
+  display: block;
 }
 
 /* one word at a time */
 .karaoke-yhchi:not(.karaoke-yhchi-lines) .karaoke-word:not(.karaoke-current) {
-	display: none;
+  display: none;
 }
 
 /* a word sung in syllables appears syllable by syllable, already in its final place */
 .karaoke-yhchi:not(.karaoke-yhchi-lines) .karaoke-syllable.karaoke-future {
-	visibility: hidden;
+  visibility: hidden;
 }
 
 /* whole line, words light up as they are sung */
 .karaoke-yhchi-lines .karaoke-word {
-	transition: opacity .08s;
+  transition: opacity 0.08s;
 }
 .karaoke-yhchi-lines .karaoke-word.karaoke-future,
 .karaoke-yhchi-lines .karaoke-syllable.karaoke-future {
-	opacity: .2;
+  opacity: 0.2;
 }
